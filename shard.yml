@@ -1,0 +1,10 @@
+name: ara3453
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Succulents & Cacti Soil Mixer — mixes soil for succulent pots by volume: compost, drainage material, base soil and cost (ARA 3453, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3453:
+    main: src/main.cr
